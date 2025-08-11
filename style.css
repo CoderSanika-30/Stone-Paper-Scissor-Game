@@ -1,0 +1,21 @@
+/* .box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    text-align: start;
+}
+.my
+{
+    color: aqua;
+}
+.newClass{
+    background-color: rgb(240, 224, 224);
+} */
+ .dark{
+    background-color: black;
+    color: white;
+ }
+ .light{
+    background-color: white;
+    color: black;
+ }
